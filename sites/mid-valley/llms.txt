@@ -21,6 +21,12 @@ All services: https://midvalleyfacilityservices.com/services/
 
 Albany, Corvallis, Lebanon, Tangent, Millersburg, Jefferson, Sweet Home, Philomath, Salem area, and Brownsville, Oregon.
 
+Service-area pages:
+- Cleaning in Corvallis, OR: https://midvalleyfacilityservices.com/service-area/corvallis-or/
+- Cleaning in Salem, OR: https://midvalleyfacilityservices.com/service-area/salem-or/
+- Cleaning in Lebanon, OR: https://midvalleyfacilityservices.com/service-area/lebanon-or/
+
+
 ## Contact
 
 - Phone: (541) 497-9599

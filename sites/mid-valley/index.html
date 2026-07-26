@@ -66,6 +66,7 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What areas does Mid-Valley Facility Services cover?", "acceptedAnswer": {"@type": "Answer", "text": "We're based in Albany, Oregon and serve the surrounding Mid-Willamette Valley, including Corvallis, Salem, Lebanon, Tangent, Millersburg, Jefferson, Sweet Home, Philomath, and Brownsville. Not sure if you're in range? Just ask."}}, {"@type": "Question", "name": "Are you licensed and insured?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mid-Valley is licensed and fully insured, and every crew member is background-checked and uniformed — the same standard we carry for public contracts, applied to every home and business we clean."}}, {"@type": "Question", "name": "What types of spaces do you clean?", "acceptedAnswer": {"@type": "Answer", "text": "We clean homes, commercial and office spaces, and government and public buildings. That means one licensed, insured local team can handle recurring house cleaning, nightly or weekly janitorial, and contract-ready public-facility work."}}, {"@type": "Question", "name": "How do I get a quote?", "acceptedAnswer": {"@type": "Answer", "text": "Call or text (541) 497-9599, or send the quote form. Every quote starts with a free, no-obligation on-site walkthrough, and we follow up within one business day."}}]},
       {
         "@type": "HomeAndConstructionBusiness",
         "@id": "https://midvalleyfacilityservices.com/#business",
@@ -441,7 +442,15 @@
           </div>
           <a href="#why">Why Us</a>
           <a href="#process">How It Works</a>
-          <a href="#areas">Service Area</a>
+          <div class="nav-drop">
+            <a href="#areas">Service Area <svg class="caret" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="nav-menu">
+              <a href="/service-area/corvallis-or/">Corvallis, OR</a>
+              <a href="/service-area/salem-or/">Salem, OR</a>
+              <a href="/service-area/lebanon-or/">Lebanon, OR</a>
+              <a class="all" href="#areas">All areas</a>
+            </div>
+          </div>
         </div>
         <div class="nav-cta">
           <!-- PLACEHOLDER phone — replace (541) 497-9599 with the real number -->
@@ -470,7 +479,15 @@
     </details>
     <a href="#why">Why Us</a>
     <a href="#process">How It Works</a>
-    <a href="#areas">Service Area</a>
+    <details class="m-drop">
+      <summary>Service Area</summary>
+      <div class="m-drop-links">
+        <a href="/service-area/corvallis-or/">Corvallis, OR</a>
+        <a href="/service-area/salem-or/">Salem, OR</a>
+        <a href="/service-area/lebanon-or/">Lebanon, OR</a>
+        <a href="#areas">All areas</a>
+      </div>
+    </details>
     <a href="#quote">Contact</a>
     <a class="btn btn-sage btn-lg" href="#quote">Request a Free Quote</a>
     <a class="btn btn-ghost btn-lg" href="tel:+15414979599">Call (541) 497-9599</a>
@@ -630,6 +647,32 @@
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">Common questions</span>
+      <h2 class="sec-head" style="font-size:clamp(1.8rem,3.4vw,2.5rem);margin-top:1rem">Questions homeowners &amp; facility managers ask</h2>
+      <div class="faq-list">
+          <div class="qa">
+            <button aria-expanded="false">What areas does Mid-Valley Facility Services cover?<span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span></button>
+            <div class="ans"><p>We're based in Albany, Oregon and serve the surrounding Mid-Willamette Valley, including Corvallis, Salem, Lebanon, Tangent, Millersburg, Jefferson, Sweet Home, Philomath, and Brownsville. Not sure if you're in range? Just ask.</p></div>
+          </div>
+          <div class="qa">
+            <button aria-expanded="false">Are you licensed and insured?<span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span></button>
+            <div class="ans"><p>Yes. Mid-Valley is licensed and fully insured, and every crew member is background-checked and uniformed — the same standard we carry for public contracts, applied to every home and business we clean.</p></div>
+          </div>
+          <div class="qa">
+            <button aria-expanded="false">What types of spaces do you clean?<span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span></button>
+            <div class="ans"><p>We clean homes, commercial and office spaces, and government and public buildings. That means one licensed, insured local team can handle recurring house cleaning, nightly or weekly janitorial, and contract-ready public-facility work.</p></div>
+          </div>
+          <div class="qa">
+            <button aria-expanded="false">How do I get a quote?<span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span></button>
+            <div class="ans"><p>Call or text (541) 497-9599, or send the quote form. Every quote starts with a free, no-obligation on-site walkthrough, and we follow up within one business day.</p></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
   <!-- AREAS -->
   <section id="areas" class="areas">
     <div class="wrap">
@@ -735,12 +778,10 @@
         </div>
         <div class="foot-col">
           <h5>Service Area</h5>
-          <ul>
-            <li>Albany, OR</li>
-            <li>Corvallis · Lebanon</li>
-            <li>Tangent · Millersburg</li>
-            <li>Jefferson · Salem area</li>
-          </ul>
+          <a href="/service-area/corvallis-or/">Corvallis, OR</a>
+          <a href="/service-area/salem-or/">Salem, OR</a>
+          <a href="/service-area/lebanon-or/">Lebanon, OR</a>
+          <span class="ph">Albany, OR &amp; the Mid-Willamette Valley</span>
         </div>
         <div class="foot-col">
           <h5>Contact</h5>
@@ -774,6 +815,16 @@
     };
     burger.addEventListener('click', () => toggle(!menu.classList.contains('open')));
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggle(false)));
+
+    // FAQ accordion
+    document.querySelectorAll('.qa').forEach(qa => {
+      const btn = qa.querySelector('button');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const open = qa.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
 
     // Reveal on scroll
     const io = new IntersectionObserver((entries) => {
