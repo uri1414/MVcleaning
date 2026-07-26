@@ -4,11 +4,18 @@
 
 ## Services
 
-- **House cleaning** — recurring (weekly / bi-weekly), deep and spring cleans, move-in / move-out, kitchens and baths. https://midvalleyfacilityservices.com/services/house-cleaning/
-- **Commercial & office cleaning** — janitorial for offices, retail, and medical or professional spaces; nightly or weekly schedules. https://midvalleyfacilityservices.com/services/commercial-cleaning/
-- **Government & public building cleaning** — licensed, insured, background-checked crews for city, county, and state facilities; contract-ready. https://midvalleyfacilityservices.com/services/government-cleaning/
+- [House cleaning](https://midvalleyfacilityservices.com/services/house-cleaning/): recurring (weekly / bi-weekly), deep and spring cleans, move-in / move-out, kitchens and baths.
+- [Commercial & office cleaning](https://midvalleyfacilityservices.com/services/commercial-cleaning/): janitorial for offices, retail, and medical or professional spaces; nightly or weekly schedules.
+- [Government & public building cleaning](https://midvalleyfacilityservices.com/services/government-cleaning/): licensed, insured, background-checked crews for city, county, and state facilities; contract-ready.
+- [All services](https://midvalleyfacilityservices.com/services/): overview of every cleaning service Mid-Valley offers.
 
-All services: https://midvalleyfacilityservices.com/services/
+## Service area
+
+Based in Albany, Oregon, serving Albany, Corvallis, Lebanon, Tangent, Millersburg, Jefferson, Sweet Home, Philomath, the Salem area, and Brownsville, Oregon.
+
+- [Cleaning in Corvallis, OR](https://midvalleyfacilityservices.com/service-area/corvallis-or/): house, office, and public-building cleaning across Corvallis and Benton County.
+- [Cleaning in Salem, OR](https://midvalleyfacilityservices.com/service-area/salem-or/): office, facility, and house cleaning across Salem and Marion County.
+- [Cleaning in Lebanon, OR](https://midvalleyfacilityservices.com/service-area/lebanon-or/): house, office, and facility cleaning across Lebanon and eastern Linn County.
 
 ## Why Mid-Valley
 
@@ -17,18 +24,9 @@ All services: https://midvalleyfacilityservices.com/services/
 - Eco-friendly, people- and pet-safe cleaning products and methods.
 - Vetted, background-checked, uniformed crews.
 
-## Service area
-
-Albany, Corvallis, Lebanon, Tangent, Millersburg, Jefferson, Sweet Home, Philomath, Salem area, and Brownsville, Oregon.
-
-Service-area pages:
-- Cleaning in Corvallis, OR: https://midvalleyfacilityservices.com/service-area/corvallis-or/
-- Cleaning in Salem, OR: https://midvalleyfacilityservices.com/service-area/salem-or/
-- Cleaning in Lebanon, OR: https://midvalleyfacilityservices.com/service-area/lebanon-or/
-
-
 ## Contact
 
+- [Home page](https://midvalleyfacilityservices.com/): Mid-Valley Facility Services LLC.
 - Phone: (541) 497-9599
 - Email: info@mvfacilityservices.com
 - Hours: Monday–Friday, 8am–5pm PT
