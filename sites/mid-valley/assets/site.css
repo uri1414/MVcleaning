@@ -107,9 +107,9 @@
     .inc{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .9rem;margin-top:1.4rem}
     .inc li{display:flex;align-items:flex-start;gap:.55rem;font-size:.96rem;color:var(--navy);font-weight:500}
     .inc svg{width:17px;height:17px;color:var(--sage);flex-shrink:0;margin-top:3px}
-    .feature .flink{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.5rem;color:var(--navy);font-weight:600}
-    .feature .flink svg{width:16px;height:16px;transition:transform .25s var(--ease)}
-    .feature .flink:hover svg{transform:translateX(4px)}
+    .flink{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.5rem;color:var(--navy);font-weight:600}
+    .flink svg{width:16px;height:16px;flex:none;transition:transform .25s var(--ease)}
+    .flink:hover svg{transform:translateX(4px)}
 
     .svc-two{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:1.6rem}
     .svc-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
