@@ -3,13 +3,28 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MZCRKDH60N"></script>
+  <!-- Google tag (gtag.js) — deferred until first interaction or browser idle
+       so the ~66 KB gtag.js stays off the main thread during load (keeps TBT
+       low). The queued pageview fires as soon as it loads, so tracking is kept. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-MZCRKDH60N');
+    (function () {
+      var loaded = false;
+      function loadGA() {
+        if (loaded) return; loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-MZCRKDH60N';
+        document.head.appendChild(s);
+      }
+      ['scroll','mousemove','touchstart','click','keydown'].forEach(function (evt) {
+        window.addEventListener(evt, loadGA, { once: true, passive: true });
+      });
+      setTimeout(loadGA, 3000);
+    })();
   </script>
   <title>House &amp; Commercial Cleaning in Corvallis, OR | Mid-Valley</title>
   <meta name="description" content="Licensed, insured house, office &amp; public-building cleaning in Corvallis, OR and Benton County. Locally owned, background-checked crews based in Albany. Free quote." />
